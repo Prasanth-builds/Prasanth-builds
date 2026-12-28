@@ -4,18 +4,18 @@
 
 I work in analytics and previously supported Azure infrastructure. I like testing what happens when a model meets messy data, a question has two meanings, or an experiment points to the wrong decision.
 
-## Six experiments you can run
+## Six projects with real-world data
 
-Each repository includes a local web demo, a FastAPI endpoint, tests and sample results. These are AI-assisted portfolio projects using simulated data or original examples.
+Each repository includes a downloadable dashboard, reproducible Python benchmark, FastAPI demo and tests. These AI-assisted portfolio experiments use historical public data. The results describe offline evaluations.
 
-| Project | What to try | Tools |
+| Project | Data | What the benchmark shows |
 | --- | --- | --- |
-| [Atlas AI](https://github.com/Prasanth-builds/atlas-ai) | Ask for conversion rate in North. See how the same ledger gives **10%** per session and **11.11%** per visitor, then inspect the SQL and source rows. | TF-IDF, SQLite |
-| [ForecastIQ](https://github.com/Prasanth-builds/forecastiq) | Change the size of a demand shock. On the default series, a weekly baseline beat the adaptive policy by **0.324 units** of mean absolute error. | scikit-learn, NumPy |
-| [ExperimentLab](https://github.com/Prasanth-builds/experimentlab) | Replay 10,000 A/B tests with zero lift. Checking 20 times pushed false positives from **5.21% to 24.39%**. | SciPy, Monte Carlo simulation |
-| [Affinity](https://github.com/Prasanth-builds/affinity) | Adjust a discovery slider and inspect which stories lose rank for repeating earlier topics. | TF-IDF, cosine similarity |
-| [Sentinel ML](https://github.com/Prasanth-builds/sentinel-ml) | Audit the cost of suppressing alerts. Delayed feedback cut false alarms from **61 to 13** but missed **3 of 25** faults. | Isolation Forest, NumPy |
-| [DocLens](https://github.com/Prasanth-builds/doclens) | Trace a **12 vs 17** quantity discrepancy across three generated documents to the exact OCR lines. | Tesseract, Pillow |
+| [ForecastIQ](https://github.com/Prasanth-builds/forecastiq) | 20.33M NYC taxi records | Gradient boosting cut next-hour pickup error by **46.1%** against the weekly baseline over 2,184 held-out hours. |
+| [ExperimentLab](https://github.com/Prasanth-builds/experimentlab) | 13.98M Criteo records | Compared three targeting policies on 2.80M held-out rows. The uplift model’s top fifth showed a **3.69 percentage point** visit lift, close to response ranking at 3.56. |
+| [Affinity](https://github.com/Prasanth-builds/affinity) | 1M MovieLens ratings | Reranking raised genre diversity from **0.691 to 0.750** while NDCG@10 moved from 0.230 to 0.229. |
+| [Sentinel ML](https://github.com/Prasanth-builds/sentinel-ml) | 284,807 card transactions | A logistic model flagged **60 of 75 frauds** in 149 alerts. Adjust the review budget to see which incidents slip through. |
+| [Atlas AI](https://github.com/Prasanth-builds/atlas-ai) | 541,909 UCI invoice lines | Reconciled SQL and Python totals across **314 country-month groups**. Ask for gross sales, credits or net sales by market. |
+| [DocLens](https://github.com/Prasanth-builds/doclens) | 100 CORD receipt images | OCR with a total-line check got **27 of 34 attempts** right. It deferred 61 receipts and excluded five without usable labels. |
 
 ## Earlier projects
 
