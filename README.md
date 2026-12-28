@@ -4,7 +4,20 @@
 
 I work in analytics and previously supported Azure infrastructure. I like testing what happens when a model meets messy data, a question has two meanings, or an experiment points to the wrong decision.
 
-## Selected work
+## Six experiments you can run
+
+Each repository includes a local web demo, a FastAPI endpoint, tests and sample results. These are AI-assisted portfolio projects using simulated data or original examples.
+
+| Project | What to try | Tools |
+| --- | --- | --- |
+| [Atlas AI](https://github.com/Prasanth-builds/atlas-ai) | Ask for conversion rate in North. See how the same ledger gives **10%** per session and **11.11%** per visitor, then inspect the SQL and source rows. | TF-IDF, SQLite |
+| [ForecastIQ](https://github.com/Prasanth-builds/forecastiq) | Change the size of a demand shock. On the default series, a weekly baseline beat the adaptive policy by **0.324 units** of mean absolute error. | scikit-learn, NumPy |
+| [ExperimentLab](https://github.com/Prasanth-builds/experimentlab) | Replay 10,000 A/B tests with zero lift. Checking 20 times pushed false positives from **5.21% to 24.39%**. | SciPy, Monte Carlo simulation |
+| [Affinity](https://github.com/Prasanth-builds/affinity) | Adjust a discovery slider and inspect which stories lose rank for repeating earlier topics. | TF-IDF, cosine similarity |
+| [Sentinel ML](https://github.com/Prasanth-builds/sentinel-ml) | Audit the cost of suppressing alerts. Delayed feedback cut false alarms from **61 to 13** but missed **3 of 25** faults. | Isolation Forest, NumPy |
+| [DocLens](https://github.com/Prasanth-builds/doclens) | Trace a **12 vs 17** quantity discrepancy across three generated documents to the exact OCR lines. | Tesseract, Pillow |
+
+## Earlier projects
 
 | Project | What I tested | Tools |
 | --- | --- | --- |
@@ -13,14 +26,3 @@ I work in analytics and previously supported Azure infrastructure. I like testin
 | [Metric Desk](https://github.com/Prasanth-builds/metric-desk) | When should an assistant ask for clarification? A vocabulary check improved routing from **27 to 29 correct decisions** on 30 development questions. | TF-IDF, SQLite, Python |
 
 More work · [Food delivery ETA prediction](https://github.com/Prasanth-builds/food-delivery-eta-prediction) · [Yulu hypothesis testing](https://github.com/Prasanth-builds/yulu-hypothesis-testing)
-
-## Six projects I’m planning
-
-| Project | First experiment | Proposed tools |
-| --- | --- | --- |
-| **Atlas AI** | Give an AI analyst two plausible definitions of the same KPI. Can it flag the ambiguity, verify the calculation with SQL and show its evidence? | LangGraph, PostgreSQL, FastAPI |
-| **ForecastIQ** | Introduce a sudden change in demand. When should a forecasting service switch to a simpler seasonal baseline? | LightGBM, MLflow, Azure |
-| **ExperimentLab** | Replay an A/B test day by day. How often does stopping at the first positive result create a false win? | SQL, SciPy, statsmodels |
-| **Affinity** | Give readers a discovery slider. How much variety can a recommender add before relevance drops? | PyTorch, FAISS |
-| **Sentinel ML** | Feed reviewer decisions back into an anomaly detector. Can it reduce repeat false alarms without missing new patterns? | Kafka, Isolation Forest, MLflow |
-| **DocLens** | Compare purchase orders, invoices and receipts. Can a model highlight conflicting quantities and point to the exact source lines? | PaddleOCR, LayoutLMv3, Pydantic |
