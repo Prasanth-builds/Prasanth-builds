@@ -6,7 +6,7 @@ I work in analytics and previously supported Azure infrastructure. I like testin
 
 ## Six projects with real-world data
 
-Each repository includes a downloadable dashboard, reproducible Python benchmark, FastAPI demo and tests. These AI-assisted portfolio experiments use historical public data. The results describe offline evaluations.
+Each repository includes a downloadable dashboard, reproducible Python benchmark, FastAPI demo and tests. The benchmarks use historical public data and measure performance offline.
 
 | Project | Data | What the benchmark shows |
 | --- | --- | --- |
